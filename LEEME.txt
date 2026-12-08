@@ -1,0 +1,1 @@
+Subir los archivos a la raíz de GitHub Pages. La base es local, sin usuarios ni sincronización. No subir respaldos ni datos privados. El archivo viaticos.html usa su propio flujo PDF; el registro administrativo es manual. Probar en dispositivos antes de usar.
